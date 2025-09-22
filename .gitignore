@@ -1,0 +1,42 @@
+# Build files
+build/
+*.o
+*.obj
+*.exe
+*.app
+*.dylib
+*.so
+*.dll
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDE files
+.vscode/
+.idea/
+*.xcodeproj/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+
+# Temporary files
+*~
+.DS_Store
+Thumbs.db
+
+# Dependencies
+external/*/
+
+# Platform specific
+*.dSYM/
+*.pdb
+*.ilk
+
+# Logs
+*.log
